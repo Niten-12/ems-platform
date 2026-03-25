@@ -1,0 +1,34 @@
+# Root
+.DS_Store
+Thumbs.db
+
+# Environment files
+**/.env
+**/.env.*
+!**/.env.properties.example
+
+# Node / Next
+**/node_modules/
+**/.next/
+**/out/
+**/build/
+**/coverage/
+**/*.tsbuildinfo
+
+# Java / Maven
+**/target/
+**/.m2/
+**/build/
+**/.classpath
+**/.project
+**/.settings/
+
+# Editors
+**/.idea/
+**/.vscode/
+
+# Logs
+**/npm-debug.log*
+**/yarn-debug.log*
+**/yarn-error.log*
+**/.pnpm-debug.log*
